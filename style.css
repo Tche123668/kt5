@@ -29,7 +29,7 @@ body {
     box-shadow: 
         inset 14px 6px 0 0 lightblue, 
         inset -18px 6px 0 -4px lightblue, 
-        172px 45px 0 -10px lightblue, 
+        /* 172px 45px 0 -10px lightblue,  */
         -22px 45px 0 -11px lightblue;
 }
 .car::after {
@@ -41,8 +41,8 @@ body {
     height: 24px;
     background: #ddd;
     border: 7px solid #222;
-    border-radius: 50%
-    /* box-shadow: ; */
+    border-radius: 50%;
+    box-shadow: 112px 0 0 0 #ddd, 112px 0 0 7px #222;
 }
 
 @keyframes move {
