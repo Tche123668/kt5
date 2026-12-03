@@ -46,7 +46,6 @@ body {
 }
 
 @keyframes move {
-    from {transform: translateX();}
-    50% {}
-    to {transform: translateX();}
+    from {transform: translateX(-200px);}
+    to {transform: translateX(calc(100vw - 250px));}
 }
