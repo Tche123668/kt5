@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: white;
+    border-bottom: 120px solid #555;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-end;
+}
+.car {
+    position: relative;
+    width: 200px;
+    height: 55px;
+    margin-bottom: 16px;
+    background: gray;
+    border-radius: 15px 35px 8px 8px;
+    animation: move 2.5s ease-out forwards;
+}
+.car::before {
+    content: "";
+    position: absolute;
+    top: -32px;
+    left: 22px;
+    width: 115px;
+    height: 32px;
+    background: gray;
+}
+.car::after {
+    content: "";
+    position: absolute;
+    top: ;
+    left: ;
+    margin-top: ;
+    margin-left: ;
+    background: gray;
+}
+
+@keyframes move {
+    from {transform: translateX();}
+    2
+    to {transform: translateX();}
+}
